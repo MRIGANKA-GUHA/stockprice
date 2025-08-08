@@ -75,7 +75,6 @@ function StockContainer() {
 
 	return (
 		<>
-			{/* Enhanced Title with Better Typography */}
 			<div className="text-center mb-8">
 				<h1 className="text-4xl font-black mb-2 bg-gradient-to-r from-blue-600 via-purple-600 to-blue-800 bg-clip-text text-transparent drop-shadow-2xl">
 					Stock Price Checker
